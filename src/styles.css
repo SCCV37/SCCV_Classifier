@@ -176,96 +176,6 @@ strong, b {
   font-weight: var(--font-weight-bold);
 }
 
-/* Utility classes for strategic emphasis */
-.emphasis-critical {
-  font-weight: var(--font-weight-bold);
-  color: #dc2626;
-}
-
-@media handheld, only screen and (min-width: 640px) {
-  .questionBody {
-    display: inline-block;
-    text-align: left;
-    margin-left: var(--space-6);
-    margin-right: var(--space-6);
-  }
-}
-
-@media handheld, only screen and (max-width: 640px) {
-  .questionBody {
-    display: inline-block;
-    text-align: left;
-    margin-left: var(--space-4);
-    margin-right: var(--space-4);
-    max-width: 320px;
-  }
-}
-
-.paragraph {
-  margin-left: var(--space-6);
-  margin-right: var(--space-6);
-}
-
-.indent {
-  margin-left: var(--space-4);
-}
-
-.weightCalc {
-  margin: var(--space-6) auto 0;
-  max-width: 32rem;
-  padding: var(--space-6);
-  background-color: var(--color-gray-100);
-  border: 2px solid var(--color-primary-500);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-md);
-  text-align: left;
-}
-
-.weightCalcTitle {
-  margin-top: 0;
-  text-align: center;
-  color: var(--color-primary-700);
-}
-
-.weightCalcNote {
-  font-size: 0.875rem;
-  color: var(--color-gray-500);
-}
-
-.weightCalc fieldset {
-  border: none;
-  padding: 0;
-}
-
-.weightCalc fieldset p {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-4);
-}
-
-.weightCalc label {
-  flex: 1;
-}
-
-.weightCalc input[type="checkbox"] {
-  width: 1.25rem;
-  height: 1.25rem;
-}
-
-.weightCalcResult {
-  margin-top: var(--space-4);
-  padding-top: var(--space-4);
-  border-top: 1px solid var(--color-gray-300);
-  font-size: 1.25rem;
-  font-weight: 600;
-  text-align: center;
-}
-
-.weightCalcResult span {
-  color: var(--color-success-500);
-}
-
 .button {
   background-color: white;
   border: 2px solid var(--color-gray-300);
@@ -341,17 +251,6 @@ strong, b {
   font-size: var(--font-size-lg);
 }
 
-.yesButton {
-  border: 2px solid var(--color-success-500);
-  color: var(--color-success-700);
-}
-
-.yesButton:hover {
-  background-color: var(--color-success-500);
-  color: white;
-  border-color: var(--color-success-600);
-}
-
 .streetButton {
   border: 2px solid var(--color-success-500);
   color: var(--color-success-700);
@@ -363,249 +262,6 @@ strong, b {
   color: white;
   border-color: var(--color-success-600);
   box-shadow: var(--shadow-lg);
-}
-
-.streetTouringButton {
-  border: 2px solid #a3a332;
-  color: #6b6b1a;
-  background: linear-gradient(135deg, #fefce8 0%, white 100%);
-}
-
-.streetTouringButton:hover {
-  background-color: #a3a332;
-  color: white;
-  border-color: #8b8b28;
-  box-shadow: var(--shadow-lg);
-}
-
-.xtremeStreetButton {
-  border: 2px solid var(--color-warning-600);
-  color: #92400e;
-  background: linear-gradient(135deg, var(--color-warning-50) 0%, white 100%);
-}
-
-.xtremeStreetButton:hover {
-  background-color: var(--color-warning-600);
-  color: white;
-  border-color: #b45309;
-  box-shadow: var(--shadow-lg);
-}
-
-.camButton {
-  border: 2px solid var(--color-primary-600);
-  color: var(--color-primary-700);
-  background: linear-gradient(135deg, var(--color-primary-50) 0%, white 100%);
-}
-
-.camButton:hover {
-  background-color: var(--color-primary-600);
-  color: white;
-  border-color: var(--color-primary-700);
-  box-shadow: var(--shadow-lg);
-}
-
-.streetPreparedButton {
-  border: 2px solid #4CAEAE;
-}
-
-.streetPreparedButton:hover {
-  background-color: #4CAEAE;
-  color: white;
-}
-
-.streetModifiedButton {
-  border: 2px solid #AE4CAE;
-}
-
-.streetModifiedButton:hover {
-  background-color: #AE4CAE;
-  color: white;
-}
-
-.preparedButton {
-  border: 2px solid var(--color-error-600);
-  color: var(--color-error-700);
-  background: linear-gradient(135deg, var(--color-error-50) 0%, white 100%);
-}
-
-.preparedButton:hover {
-  background-color: var(--color-error-600);
-  color: white;
-  border-color: var(--color-error-700);
-  box-shadow: var(--shadow-lg);
-}
-
-.modifiedButton {
-  border: 2px solid black;
-}
-
-.modifiedButton:hover {
-  background-color: black;
-  color: white;
-}
-
-.gt1Button {
-  border: 2px solid #b39886;
-}
-
-.gt1Button:hover {
-  background-color: #b39886;
-  color: white;
-}
-
-.gt2Button {
-  border: 2px solid #006b73;
-}
-
-.gt2Button:hover {
-  background-color: #006b73;
-  color: white;
-}
-
-.gt3Button {
-  border: 2px solid #40d9ff;
-}
-
-.gt3Button:hover {
-  background-color: #40d9ff;
-  color: white;
-}
-
-.gtaButton {
-  border: 2px solid #acdae6;
-}
-
-.gtaButton:hover {
-  background-color: #acdae6;
-  color: white;
-}
-
-.gtxButton {
-  border: 2px solid #2d86b3;
-}
-
-.gtxButton:hover {
-  background-color: #2d86b3;
-  color: white;
-}
-
-.improvedTouring {
-  border: 2px solid #0058a6;
-}
-
-.improvedTouring:hover {
-  background-color: #0058a6;
-  color: white;
-}
-
-.superTouring {
-  border: 2px solid #40a6ff;
-}
-
-.superTouring:hover {
-  background-color: #40a6ff;
-  color: white;
-}
-
-.production {
-  border: 2px solid #0d1c33;
-}
-
-.production:hover {
-  background-color: #0d1c33;
-  color: white;
-}
-
-.americanSedan {
-  border: 2px solid #acbbe6;
-}
-
-.americanSedan:hover {
-  background-color: #acbbe6;
-  color: white;
-}
-
-.specMiata {
-  border: 2px solid #000059;
-}
-
-.specMiata:hover {
-  background-color: #000059;
-  color: white;
-}
-
-.aSports {
-  border: 2px solid #4330bf;
-}
-
-.aSports:hover {
-  background-color: #4330bf;
-  color: white;
-}
-
-.t1 {
-  border: 2px solid #b380ff;
-}
-
-.t1:hover {
-  background-color: #b380ff;
-  color: white;
-}
-
-.t2 {
-  border: 2px solid #3b264d;
-}
-
-.t2:hover {
-  background-color: #3b264d;
-  color: white;
-}
-
-.t3 {
-  border: 2px solid #d600e6;
-}
-
-.t3:hover {
-  background-color: #d600e6;
-  color: white;
-}
-
-.t4 {
-  border: 2px solid #73004d;
-}
-
-.t4:hover {
-  background-color: #73004d;
-  color: white;
-}
-
-.bSpec {
-  border: 2px solid #e639ac;
-}
-
-.bSpec:hover {
-  background-color: #e639ac;
-  color: white;
-}
-
-.specMX5 {
-  border: 2px solid #b386a4;
-}
-
-.specMX5:hover {
-  background-color: #b386a4;
-  color: white;
-}
-
-.noButton {
-  border: 2px solid var(--color-error-500);
-  color: var(--color-error-700);
-}
-
-.noButton:hover {
-  background-color: var(--color-error-500);
-  color: white;
-  border-color: var(--color-error-600);
 }
 
 .sansserif {
@@ -669,7 +325,7 @@ strong, b {
   flex: 1;
 }
 
-.intro-card, .disclaimer-card, .feedback-card {
+.intro-card, .feedback-card {
   background-color: white;
   border-radius: var(--radius-2xl);
   padding: var(--space-8);
@@ -703,17 +359,6 @@ strong, b {
   flex-direction: column;
   gap: var(--space-4);
   align-items: center;
-}
-
-.disclaimer-card {
-  background: linear-gradient(135deg, var(--color-error-50) 0%, white 100%);
-  border-left: 4px solid var(--color-error-500);
-}
-
-.disclaimer-content {
-  font-size: var(--font-size-sm);
-  line-height: var(--line-height-relaxed);
-  color: #1f2937 !important;
 }
 
 .feedback-card {
@@ -751,7 +396,7 @@ strong, b {
     gap: var(--space-6);
   }
 
-  .intro-card, .disclaimer-card, .feedback-card {
+  .intro-card, .feedback-card {
     padding: var(--space-12);
   }
 }
@@ -759,18 +404,13 @@ strong, b {
 @media (min-width: 1024px) {
   .main-content {
     display: grid;
-    grid-template-columns: 2fr 1fr;
+    grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto auto;
     gap: var(--space-8);
   }
 
   .intro-card {
-    grid-column: 1 / 2;
-    grid-row: 1 / 2;
-  }
-
-  .disclaimer-card {
-    grid-column: 2 / 3;
+    grid-column: 1 / -1;
     grid-row: 1 / 2;
   }
 
@@ -778,46 +418,6 @@ strong, b {
     grid-column: 1 / -1;
     grid-row: 2 / 3;
   }
-}
-
-/* Questionnaire Button Container */
-.question {
-  position: relative;
-}
-
-.question .button {
-  margin-top: var(--space-8);
-  margin-bottom: var(--space-4);
-  min-width: 120px;
-  width: auto;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: var(--space-4) var(--space-8);
-}
-
-.question .button + .button {
-  margin-left: var(--space-4);
-}
-
-/* Ensure consistent spacing after question content */
-.questionBody + br + .button,
-.questionBody + .button {
-  margin-top: var(--space-8);
-}
-
-/* Make all questionnaire buttons equal width */
-.question .yesButton,
-.question .noButton {
-  min-width: 140px;
-  width: 140px;
-  flex-shrink: 0;
-}
-
-/* Continue button styling */
-.question .yesButton:only-of-type {
-  min-width: 160px;
-  width: 160px;
 }
 
 /* Legacy center class for backward compatibility */
@@ -967,68 +567,6 @@ fieldset label {
   }
 }
 
-/* Legacy positioning classes for navigation buttons */
-.left,
-.right {
-  display: inline-block;
-}
-
-.question {
-  display: none;
-}
-
-.subclasses {
-  color: #000000;
-  width: 50%;
-  margin: 0 auto;
-  padding: var(--space-4);
-}
-
-.subclass {
-  color: #f4f4f4;
-  font-weight: var(--font-weight-medium);
-  white-space: pre;
-  text-align: center;
-  font-size: var(--font-size-lg);
-  margin-bottom: var(--space-3);
-}
-
-.eligible {
-  display: none;
-  color: #16a34a;
-  font-weight: var(--font-weight-semibold);
-  text-align: center;
-  font-size: var(--font-size-xl);
-  margin-top: var(--space-4);
-  margin-bottom: var(--space-4);
-}
-
-.specificClass {
-  color: #1f2937;
-  font-weight: var(--font-weight-semibold);
-  white-space: pre;
-  text-align: center;
-  font-size: var(--font-size-xl);
-  margin: var(--space-4) 0;
-}
-
-.notEligible {
-  display: none;
-  color: #dc2626;
-  font-weight: var(--font-weight-semibold);
-  text-align: center;
-  font-size: var(--font-size-xl);
-  margin-top: var(--space-4);
-  margin-bottom: var(--space-4);
-}
-
-.notEligibleExplanation {
-  color: black;
-  font-weight: var(--font-weight-normal);
-  font-size: var(--font-size-base);
-  margin: var(--space-3) 0;
-}
-
 /* Modern Select Dropdown Styling */
 .select-css {
   display: inline-block;
@@ -1108,7 +646,7 @@ table, th, td {
 
 th, td {
   padding: 15px;
-  width: 10%;
+  width: auto;
   text-align: center;
   vertical-align: middle;
   position: relative;
@@ -1141,12 +679,12 @@ th, td {
 }
 
 /* Table cell hover styling */
-.classesTable a[data-tooltip] {
+.classesTable span[data-tooltip] {
   cursor: pointer;
   transition: all 0.2s ease;
 }
 
-.classesTable a[data-tooltip]:hover {
+.classesTable span[data-tooltip]:hover {
   background-color: var(--color-primary-100);
   color: var(--color-primary-900);
   transform: scale(1.05);
@@ -1157,10 +695,9 @@ td:hover {
   background-color: var(--color-gray-300);
 }
 
-.classesTable a {
+.classesTable span {
   overflow: hidden;
   display: block;
-  text-decoration: none;
   color: var(--color-gray-900);
   word-wrap: break-word;
   hyphens: auto;
@@ -1174,13 +711,7 @@ td:hover {
   color: var(--color-gray-50);
 }
 
-.possibleClasses {
-  color: #000000;
-  width: 50%;
-  margin: 0 auto;
-}
-
-/* Table toggle and eligible classes list */
+/* Table toggle and selected class list */
 .table-controls {
   margin-bottom: var(--space-4);
   text-align: center;
@@ -1205,7 +736,7 @@ td:hover {
   box-shadow: var(--shadow-md);
 }
 
-.eligible-classes-list {
+.car-classes-list {
   display: none;
   background: var(--color-gray-100);
   border: 2px solid var(--color-primary-200);
@@ -1215,7 +746,7 @@ td:hover {
   box-shadow: var(--shadow-lg);
 }
 
-.eligible-classes-list h3 {
+.car-classes-list > p {
   color: var(--color-primary-700);
   margin-top: 0;
   margin-bottom: var(--space-4);
@@ -1223,49 +754,46 @@ td:hover {
   font-size: var(--font-size-xl);
 }
 
-.eligible-classes-grid {
+.car-classes-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: var(--space-4);
 }
 
-.eligible-class-item {
+.car-class-item {
   background: white;
   border: 2px solid var(--color-primary-300);
   border-radius: var(--radius-lg);
   padding: var(--space-4);
   text-align: center;
   transition: all 0.2s ease;
-  cursor: pointer;
-  text-decoration: none;
   color: var(--color-gray-900);
   box-shadow: var(--shadow-sm);
 }
 
-.eligible-class-item:hover {
+.car-class-item:hover {
   background: var(--color-primary-50);
   border-color: var(--color-primary-500);
   transform: translateY(-2px);
   box-shadow: var(--shadow-md);
-  text-decoration: none;
   color: var(--color-gray-900);
 }
 
-.eligible-class-acronym {
+.car-class-acronym {
   font-size: var(--font-size-xl);
   font-weight: var(--font-weight-bold);
   color: #000000;
   margin-bottom: var(--space-2);
 }
 
-.eligible-class-name {
+.car-class-name {
   font-size: var(--font-size-sm);
   color: #000000;
   line-height: var(--line-height-tight);
   font-weight: var(--font-weight-semibold);
 }
 
-.no-eligible-classes {
+.no-car-classes {
   text-align: center;
   color: var(--color-gray-600);
   font-style: italic;
@@ -1350,80 +878,4 @@ td:hover {
 .nav-button.primary:hover {
   background: var(--color-primary-700);
   border-color: var(--color-primary-600);
-}
-
-.hamburger-menu {
-  background: rgba(0, 0, 0, 0.1);
-  border: 1px solid rgba(0, 0, 0, 0.2);
-  color: var(--color-gray-900);
-  padding: var(--space-2);
-  border-radius: var(--radius-md);
-  font-size: var(--font-size-lg);
-  cursor: pointer;
-  transition: all 0.2s ease;
-  width: 40px;
-  height: 40px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.hamburger-menu:hover {
-  background: rgba(255, 255, 255, 0.2);
-  border-color: rgba(255, 255, 255, 0.3);
-}
-
-
-
-.sidebar {
-  height: 100%;
-  width: 0;
-  position: fixed;
-  z-index: 200;
-  top: 0;
-  left: 0;
-  background-color: #111;
-  overflow-x: hidden;
-  transition: 0.5s;
-  padding-top: 60px;
-}
-
-.sidebar a {
-  padding: 8px 8px 8px 32px;
-  text-decoration: none;
-  font-size: 25px;
-  color: #ffffff;
-  display: block;
-  transition: 0.3s;
-}
-
-.sidebar a:hover {
-  color: #ffffff;
-}
-
-.sidebar .closebtn {
-  position: absolute;
-  top: 0;
-  right: 25px;
-  font-size: 36px;
-  margin-left: 50px;
-}
-
-#main {
-  transition: margin-left .5s;
-  padding: 16px;
-}
-
-/* On smaller screens, where height is less than 450px, change the style of the sidenav (less padding and a smaller font size) */
-@media screen and (max-height: 450px) {
-  .sidebar {padding-top: 15px;}
-  .sidebar a {font-size: 18px;}
-}
-
-.TwoThousandFiveorOlderECU {
-  display: none;
-}
-
-.NineteenNinetyFiveorOlderECU {
-  display: none;
 }

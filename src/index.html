@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="Description" content="SCCA Solo Classifier Application - Home Page">
-    <title>SCCV Car Classification Assistant</title>
+    <meta name="Description" content="SCCA Street class lookup">
+    <title>SCCV Street Class Lookup</title>
     <script src="common.js"></script>
     <link rel="stylesheet" href="styles.css">
     <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
@@ -14,36 +14,19 @@
   <body>
     <div class="container">
       <header class="header-card">
-        <h2>Welcome to the Sports Car Club of Vermont Classification Assistant!</h2>
+        <h2>Welcome to the Sports Car Club of Vermont Street Class Lookup!</h2>
       </header>
 
       <main class="main-content">
         <div class="intro-card">
           <h2>Get Started</h2>
-          <p>Figure out which class your car belongs to.</p>
+          <p>Look up the listed Street classes for your car.</p>
 
           <div class="action-buttons">
-            <button class="button button-primary preparedButton" onclick="window.location.href = '/a/index.html';">
+            <button class="button button-primary streetButton" onclick="window.location.href = '/a/index.html';">
               <span class="button-icon">🏁</span>
-              Begin Autocross Classification
+              Find Your Street Class
             </button>
-            <!-- TODO Implement Road Racing component of website
-            <button class="button button-secondary modifiedButton" onclick="window.location.href = '/rr/index.html';">
-              <span class="button-icon">🏎️</span>
-              Road Racing Classification
-            </button>
-            -->
-          </div>
-        </div>
-
-        <div class="disclaimer-card">
-          <div class="disclaimer-content">
-            <span class="emphasis-critical">DISCLAIMER</span>: This classifier is based on the SCCA Solo Classification Rules for 2026.
-            Please refer to the <a href="https://www.scca.com/pages/solo-cars-and-rules">latest rules</a>
-            as the official source of information.
-            <br>
-            <br>
-            This is a work-in-progress, future goals will be to include modification points and Ice Time Trial classifications.
           </div>
         </div>
 

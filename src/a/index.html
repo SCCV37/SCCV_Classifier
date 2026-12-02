@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="Description" content="SCCA Solo Classifier Application - Autocross Starting Page">
-    <title>SCCA Solo Classification Assistant</title>
+    <meta name="Description" content="SCCA Street class lookup">
+    <title>SCCA Street Class Lookup</title>
     <script src="../common.js"></script>
     <link rel="stylesheet" href="../styles.css">
     <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
@@ -15,10 +15,9 @@
     <!-- Modern Top Navigation Bar -->
     <nav class="top-nav">
       <div class="nav-left">
-        <!-- No hamburger menu needed on index page -->
       </div>
       <div class="nav-center">
-        <h1 class="nav-title">SCCA Solo Classification Assistant</h1>
+        <h1 class="nav-title">SCCA Street Class Lookup</h1>
       </div>
       <div class="nav-right">
         <button class="nav-button" onclick="window.location.href = '/index.html';" title="Return to home page">
@@ -29,51 +28,47 @@
     <div class="center sansserif">
       <div id="makeModelYear">
         <p id="makeModelYearQuestion">
-          Please choose the make, model, and year of your car.
+          Choose your car's make, model, and year.
           <br>
-          The classes you are eligible for
-          will be highlighted.
+          Any listed SCCA Street classes will be highlighted.
         </p>
         <div id="dropDownMenus" class="center menus">
           <fieldset>
             <p>
               <label for="make">Make:</label>
-              <select name="make" id="make" class="select-css" onchange="setState(['make'], [this.value]); lookupMakeModelYear();">
+              <select name="make" id="make" class="select-css" onchange="setLookupState('make', this.value); lookupMakeModelYear();">
               </select>
             </p>
             <p>
               <label for="model">Model:</label>
-              <select name="model" id="model" class="select-css" onchange="setState(['model'], [this.value]); lookupMakeModelYear();">
+              <select name="model" id="model" class="select-css" onchange="setLookupState('model', this.value); lookupMakeModelYear();">
               </select>
             </p>
             <p>
               <label for="year">Year:</label>
-              <select name="year" id="year" class="select-css" onchange="setState(['year'], [this.value]); lookupMakeModelYear();">
+              <select name="year" id="year" class="select-css" onchange="setLookupState('year', this.value); lookupMakeModelYear();">
               </select>
             </p>
           </fieldset>
         </div>
         <p>
-          Choose your class below.
-          <br>
-          Classes are <i>roughly</i> in order from least to most
-          modified, from left to right.
+          Select your car's make, model, and year to see the listed Street classes.
         </p>
       </div>
 
       <!-- Table Toggle Controls -->
       <div class="table-controls">
         <button class="toggle-table-btn" onclick="toggleTableView()" id="toggleTableBtn">
-          Show Eligible Classes Only
+          Show My Street Classes
         </button>
       </div>
 
-      <!-- Eligible Classes List (Hidden by default) -->
-      <div class="eligible-classes-list" id="eligibleClassesList">
-        <p>Your Eligible Classes</p>
-        <div class="eligible-classes-grid" id="eligibleClassesGrid">
-          <div class="no-eligible-classes">
-            Please select your car's make, model, and year to see eligible classes.
+      <!-- Street Classes List (Hidden by default) -->
+      <div class="car-classes-list" id="carClassesList">
+        <p>Your Street Classes</p>
+        <div class="car-classes-grid" id="carClassesGrid">
+          <div class="no-car-classes">
+            Please select your car's make, model, and year to see its Street classes.
           </div>
         </div>
       </div>
@@ -81,148 +76,40 @@
       <div class="classesTable" id="classesTableContainer">
         <table id="classesTable">
           <tr>
-            <th title="Street Classes">Street</th>
-            <th title="Spec Classes">Spec</th>
-            <th title="Street Touring Classes">ST</th>
-            <th title="Classic American Muscle">CAM</th>
-            <th title="Electric Vehicle Experimental">EVX</th>
-            <th title="Xtreme Street Classes">XS</th>
-            <th title="Street Prepared Classes">SP</th>
-            <th title="Street Modified Classes">SM</th>
-            <th title="Prepared Classes">Prepared</th>
-            <th title="Modified Classes">Modified</th>
+            <th title="SCCA Street Classes">Street</th>
           </tr>
           <tr>
-            <td id="ss"><a id="ss-a" href="/a/s.html"></a></td>
-            <td id="ssc"><a id="ssc-a" href="/a/ssc.html"></a></td>
-            <td id="sst"><a id="sst-a" href="/a/st.html"></a></td>
-            <td id="camc"><a id="camc-a" href="/a/cam.html"></a></td>
-            <td id="evx"><a id="evx-a" href="/a/ev.html"></a></td>
-            <td id="xa"><a id="xa-a" href="/a/x.html"></a></td>
-            <td id="ssp"><a id="ssp-a" href="/a/sp.html"></a></td>
-            <td id="ssm"><a id="ssm-a" href="/a/sm.html"></a></td>
-            <td id="xp"><a id="xp-a" href="/a/p.html"></a></td>
-            <td id="am"><a id="am-a" href="/a/m.html"></a></td>
+            <td id="ss"><span id="ss-a"></span></td>
           </tr>
           <tr>
-            <td id="as"><a id="as-a" href="/a/s.html"></a></td>
-            <td id="csm"><a id="csm-a" href="/a/csm.html"></a></td>
-            <td id="ast"><a id="ast-a" href="/a/st.html"></a></td>
-            <td id="camt"><a id="camt-a" href="/a/cam.html"></a></td>
-            <td></td>
-            <td id="xb"><a id="xb-a" href="/a/x.html"></a></td>
-            <td id="csp"><a id="csp-a" href="/a/sp.html"></a></td>
-            <td id="sm"><a id="sm-a" href="/a/sm.html"></a></td>
-            <td id="cp"><a id="cp-a" href="/a/p.html"></a></td>
-            <td id="bm"><a id="bm-a" href="/a/m.html"></a></td>
+            <td id="as"><span id="as-a"></span></td>
           </tr>
           <tr>
-            <td id="bs"><a id="bs-a" href="/a/s.html"></a></td>
-            <td id="csx"><a id="csx-a" href="/a/csx.html"></a></td>
-            <td id="bst"><a id="bst-a" href="/a/st.html"></a></td>
-            <td id="cams"><a id="cams-a" href="/a/cam.html"></a></td>
-            <td></td>
-            <td id="xu"><a id="xu-a" href="/a/x.html"></a></td>
-            <td id="dsp"><a id="dsp-a" href="/a/sp.html"></a></td>
-            <td id="smf"><a id="smf-a" href="/a/sm.html"></a></td>
-            <td id="dp"><a id="dp-a" href="/a/p.html"></a></td>
-            <td id="cm"><a id="cm-a" href="/a/m.html"></a></td>
+            <td id="bs"><span id="bs-a"></span></td>
           </tr>
           <tr>
-            <td id="cs"><a id="cs-a" href="/a/s.html"></a></td>
-            <td></td>
-            <td id="cst"><a id="cst-a" href="/a/st.html"></a></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td id="esp"><a id="esp-a" href="/a/sp.html"></a></td>
-            <td></td>
-            <td id="ep"><a id="ep-a" href="/a/p.html"></a></td>
-            <td id="dm"><a id="dm-a" href="/a/m.html"></a></td>
+            <td id="cs"><span id="cs-a"></span></td>
           </tr>
           <tr>
-            <td id="ds"><a id="ds-a" href="/a/s.html"></a></td>
-            <td></td>
-            <td id="dst"><a id="dst-a" href="/a/st.html"></a></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td id="fsp"><a id="fsp-a" href="/a/sp.html"></a></td>
-            <td></td>
-            <td id="fp"><a id="fp-a" href="/a/p.html"></a></td>
-            <td id="em"><a id="em-a" href="/a/m.html"></a></td>
+            <td id="ds"><span id="ds-a"></span></td>
           </tr>
           <tr>
-            <td id="es"><a id="es-a" href="/a/s.html"></a></td>
-            <td></td>
-            <td id="est"><a id="est-a" href="/a/st.html"></a></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td id="fm"><a id="fm-a" href="/a/m.html"></a></td>
+            <td id="es"><span id="es-a"></span></td>
           </tr>
           <tr>
-            <td id="fs"><a id="fs-a" href="/a/s.html"></a></td>
-            <td></td>
-            <td id="gst"><a id="gst-a" href="/a/st.html"></a></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
+            <td id="fs"><span id="fs-a"></span></td>
           </tr>
           <tr>
-            <td id="gs"><a id="gs-a" href="/a/s.html"></a></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
+            <td id="gs"><span id="gs-a"></span></td>
           </tr>
           <tr>
-            <td id="hs"><a id="hs-a" href="/a/s.html"></a></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
+            <td id="hs"><span id="hs-a"></span></td>
           </tr>
           <tr>
-            <td id="ssr"><a id="ssr-a" href="/a/s.html"></a></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
+            <td id="ssr"><span id="ssr-a"></span></td>
           </tr>
         </table>
       </div>
-      <p id="nocNotice">
-      If your car is not listed then you should attempt to class your car using the NOC rules
-      <br>
-      (Not Otherwise Classified).
-      </p>
-      <p>
-      Please refer to the <a href="https://www.scca.com/pages/solo-cars-and-rules">SCCA rulebook</a>
-      if this happens, or get in contact with an experienced autocrosser to help you out!
-      </p>
       <p>
         Have feedback? This website is open source. Any feedback/contributions are welcome
         <a href="https://github.com/Bjorn248/scca_classifier" target="_blank" rel="noopener noreferrer">on Github</a>.

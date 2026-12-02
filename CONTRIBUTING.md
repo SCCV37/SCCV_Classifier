@@ -9,60 +9,30 @@ One item of note is dangling commas. We want dangling commas. This cleans up git
 copy/pasting within the code much easier.
 
 ## Repo Layout
-All website code is stored in `src`. The code that is used to generate the website is stored in
-`templates`.
+All website code is stored in `src`. `templates/common.js.tmpl` mirrors the generated class lookup
+data in `src/common.js`.
 
 ```
 src
 ├── a
-│   ├── cam.html
-│   ├── ev.html
 │   ├── index.html
-│   ├── m.html
-│   ├── p.html
-│   ├── s.html
-│   ├── sm.html
-│   ├── sp.html
-│   ├── ssc.html
-│   ├── st.html
-│   └── x.html
 ├── common.js
 ├── favicon.ico
 ├── index.html
-├── rr
-│   └── index.html
 └── styles.css
 templates
-├── a
-│   ├── m.html.tmpl
-│   ├── p.html.tmpl
-│   ├── s.html.tmpl
-│   ├── sm.html.tmpl
-│   ├── sp.html.tmpl
-│   ├── ssc.html.tmpl
-│   └── st.html.tmpl
 └── common.js.tmpl
 ```
 
-Underneath `a` (for autocross) there a `.html` file for each class. This needs to have an entry in
-`common.js` under  `subclassMap` as well as `carFlags`. `carFlags` determines the order in which the
-various divs on the class page are either shown or hidden as questions are answered.
-
-`rr` is currently not finished or used, but my hope was to make this the road racing (GCR) section
-of the website. I started with autocross since that's what I am more familiar with currently.
+The `a/index.html` page contains the vehicle lookup and Street class list. `subclassMap` provides
+class labels, and `allSoloCars` maps each vehicle to its listed classes.
 
 ## Fixing a class/year issue
-All the makes, models, and years are stored in a HUGE object called `allSoloCars` in `src/common.js`.
-This file is generated from a `templates/common.js.tmpl`. You can iterate in src/common.js locally but
-PRs must include a change to both the file in `templates` and the file in `src`.
+All makes, models, years, and listed classes are stored in `allSoloCars` in both
+`src/common.js` and `templates/common.js.tmpl`. Keep the lookup data consistent in both files.
 
 Adjusting the classing for a car should be as simple as finding it and fixing the array that defines
 its classes.
-
-## Adding a class
-This is a bit more complicated, but basically it boils down to copying an existing class page, such
-as `src/a/xs.html` and replacing all instances of `xs` and `xtreme street` with your new class
-information.
 
 ## Sorting allSoloCars
 The website displays the makes, models, years, etc of the cars in allSoloCars in the order that they
